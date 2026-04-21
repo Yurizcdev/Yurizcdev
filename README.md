@@ -5,7 +5,8 @@ Estudante de Sistemas de Informação na FACCAT. Atualmente focado em aprender l
 - 🎓 Cursando o 1º semestre de Sistemas de Informação.
 - 🚀 No momento, estou estudando: Javascript, React, Next, Vue, Node, HTML, CSS, jQuery, Bootstrap Webpack, Gulp, MySQL...
 - 🛠️ Habilidades: Git, GitHub, Lógica de Programação.
-- 📫 Como me encontrar: yurizcrestani@gmail.com / https://www.google.com/search?q=https://www.linkedin.com/in/yurizcrestani
+- 📫 Como me encontrar: yurizcrestani@gmail.com / [Uploading LinkedIn.url…]()
 
 ---
 *Este perfil é meu laboratório de estudos e evolução técnica.*
+
